@@ -1,0 +1,48 @@
+Resumen
+en el video se explica a detalle inicialmente cada uno de 
+los comandos principales de git y el como se estructura todo
+el proceso desde el working directory - staging area - repository
+se descarga el programa de git para comenzar a poner en practica los
+comandos y funciones, al tener correctamente instalado git procede
+a explicar y poner en practica los comandos y las formas en las que 
+se usan cada uno como tambien como moverse entre ramas o versiones
+de cada prueba como la master/main a una alternativa. Por ultimo 
+explica como iniciar sesion en github y subir desde el editor de codigo
+todo el proyecto y tambien como descargar y pegar uno desde github.
+
+1. ¿Qué es GIT? es un sistema de control de versiones que controla las 
+distintas versiones de un programa
+
+2. ¿Cuáles son los comandos más importantes y para que sirven?
+- git init (comenzar a usar git)
+- git add <file> (pasar los archivos del working directory al staging área)
+- git status (ver en que estado están tus archivos
+- git commit (pasar los archivos del staging área al repository)
+- git push (subir a repositorio remoto)
+- git pull (se obtienen los cambios que han realizado otros desarrolladores
+- git clone (copia desde servidor central a la computadora para poder trabajar)
+- ls (listar directorios y archivos)
+- pwd ( para ver en que ruta de nuestro sistema esta el terminal)
+- git config --global user.email "" (para configurar el email de este usuario)
+- git config --global user.name "" (para configurar el email de este usuario)
+- git log (para ver todos los commits que hemos creado)
+- git checkout (para revertir los cambios de los archivos)
+- git diff (para ver las diferencias hechas en los archivos)
+- git commit -m "" (para escribir mensajes mas rapido sin entrar al editor al hacer un commit)
+- git branch (ver las versiones de pruebas en las que estoy como la master o una alternativa)
+- git add . (para agregar todos los archivos a la vez)
+
+3. ¿Cuál es la diferencia entre Git y Github? en git se administran las diferentes versiones 
+o pruebas de un programa y se guardan con diferentes comandos para que otros programadores las 
+usen, por otra parte github es una pagina donde se pueden subir diferentes proyectos que realizan
+los programadores y en este es donde se almacenan y suben los proyectos que se realizan con sus 
+respectivas versiones 
+
+4. Enumere los comandos para subir cambios a un repositorio.
+- git status
+- git add .
+- git commit -m ""
+- git push
+
+5. ¿Qué es una branch  ? es una version de el trabajo en la cual se pueden realizar cambios,
+es como crear una copia de pruebas sin realizar cambios significativos al proyecto principal (master/main)
